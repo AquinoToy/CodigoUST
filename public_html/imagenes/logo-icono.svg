@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Logotipo de CodigoUST">
+  <rect x="4" y="4" width="112" height="112" rx="30" fill="#315567"/>
+  <g fill="none" stroke="#f7f7f7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="44,42 26,60 44,78"/>
+    <line x1="58" y1="84" x2="68" y2="36"/>
+    <polyline points="78,42 96,60 78,78"/>
+  </g>
+  <circle cx="98" cy="22" r="7" fill="#8aa49b"/>
+</svg>

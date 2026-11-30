@@ -1,0 +1,4 @@
+# CodigoUST · configuración de Apache (si al subir el sitio ves error 500,
+# borra este archivo: significa que el servidor no permite estas opciones).
+Options -Indexes
+DirectoryIndex index.php

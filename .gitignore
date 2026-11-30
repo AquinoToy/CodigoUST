@@ -1,0 +1,24 @@
+# Configuración con la contraseña real de la base de datos: NUNCA subir a GitHub
+datos/config.php
+
+# Currículums de alumnos (datos personales)
+datos/privado/cv/*
+!datos/privado/cv/.gitkeep
+
+# Imágenes subidas por usuarios
+public_html/subidas/logos/*
+public_html/subidas/fotos/*
+!public_html/subidas/logos/.gitkeep
+!public_html/subidas/fotos/.gitkeep
+
+# Registros y temporales
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

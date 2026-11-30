@@ -1,0 +1,56 @@
+/* =====================================================================
+   CodigoUST · Variables de diseño
+   La paleta sale del primer entregable (sección «Paleta de colores»).
+   ===================================================================== */
+:root {
+  /* Colores base */
+  --paper: #f7f7f7;        /* blanco suave */
+  --fog: #e6e6e6;          /* gris claro */
+  --mist-blue: #d9dee4;    /* gris azulado */
+  --deep-teal: #315567;    /* azul petróleo */
+  --sage: #8aa49b;         /* verde salvia */
+
+  /* Tonos derivados (contraste y estados hover) */
+  --ink: #1e3440;          /* azul muy oscuro: texto sobre salvia */
+  --deep-teal-hover: #264354;
+  --sage-hover: #9db5ad;
+
+  /* Colores de apoyo (la paleta no incluye error ni advertencia) */
+  --error: #b83a2e;
+  --error-fondo: #f6e1de;
+  --warning: #e0a800;
+  --warning-fondo: #faf0cf;
+  --exito-fondo: #dfe9e4;
+
+  /* Roles semánticos */
+  --bg-page: var(--paper);
+  --bg-header: var(--paper);
+  --bg-section: var(--mist-blue);
+  --bg-card: var(--fog);
+  --text-main: var(--deep-teal);
+  --text-strong: var(--ink);
+  --text-on-dark: var(--paper);
+  --link: var(--deep-teal);
+  --borde: rgba(49, 85, 103, 0.35);
+
+  /* Tipografía */
+  --fuente: Inter, "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --texto-chico: 0.875rem;
+  --texto-base: 1rem;
+  --texto-grande: 1.125rem;
+
+  /* Espacios, bordes y sombras */
+  --espacio-1: 0.25rem;
+  --espacio-2: 0.5rem;
+  --espacio-3: 0.75rem;
+  --espacio-4: 1rem;
+  --espacio-5: 1.5rem;
+  --espacio-6: 2rem;
+  --espacio-7: 3rem;
+  --espacio-8: 4.5rem;
+  --radio: 0.5rem;
+  --radio-grande: 1rem;
+  --sombra: 0 1px 2px rgba(30, 52, 64, 0.12), 0 4px 12px rgba(30, 52, 64, 0.08);
+  --ancho-sitio: 72rem;
+  --ancho-angosto: 38rem;
+}
